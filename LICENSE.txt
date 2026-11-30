@@ -1,0 +1,26 @@
+CdRip - Copyright (c) 2026 Fungusware. All rights reserved.
+
+FREE USE
+You may use CdRip free of charge, for personal or business use. You may share
+the complete, unchanged release ZIP, as long as you don't charge for it.
+
+RESTRICTIONS
+The CdRip source code is not included. Except where the law or the next section
+allows it, you may not sell, modify or reverse engineer CdRip's own program
+files.
+
+THIRD-PARTY SOFTWARE
+CdRip includes software owned by others, listed in THIRD-PARTY-NOTICES.txt.
+Their own licences apply to those parts, and nothing here limits the rights
+those licences give you. In particular, the LAME MP3 encoder is covered by the
+GNU Library General Public License. You may replace the LAME library files with
+your own compatible version, and you may modify CdRip for your own use and
+reverse engineer it as needed to debug such changes.
+
+YOUR MUSIC
+You are responsible for only copying CDs you are allowed to copy.
+
+NO WARRANTY
+CdRip is provided "as is", without warranty of any kind. To the extent the law
+allows, Fungusware is not liable for any loss or damage from using it. This does
+not limit any rights you have under consumer law that cannot be excluded.
