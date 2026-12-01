@@ -30,6 +30,7 @@ Covers come from the [Cover Art Archive](https://coverartarchive.org); like any 
 
 **Version history**
 
+- **0.9.4:** a scratched CD no longer gets stuck. A song that's hard to read can be skipped, and is skipped by itself after 2 minutes on bad spots. The other songs are still copied. A good copy saved earlier on the computer is kept, and used if the song can't be read this time.
 - **0.9.3:** when you've finished, an **Eject my USB stick** button says when it's safe to take the stick out.
 - **0.9.2:** the CD tray opens by itself when a CD is needed, on drives that support it. The name of the song being copied is shown.
 - **0.9.1:** the help message now reads "Stuck? Phone for help." The version number is shown on screen.
