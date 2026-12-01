@@ -8,6 +8,26 @@ CdRip is a free Windows console app. It was made to put CDs on a USB stick for a
 
 ## [Download the latest release](https://github.com/Fungusware/CdRip-releases/releases)
 
+## Copy my CD: the easy version
+
+For people who would rather not deal with computers. It's a full-screen window with large text: one step at a time, nothing to type, and big **Yes** and **No** buttons. It shows the CD cover (when there is one) to check it's the right album, then copies the music to the PC and a USB stick.
+
+> **Beta.** It has only been tried with a practice CD and USB stick so far. Copy one real CD yourself before handing it to someone else.
+
+**Install:** on a 64-bit Windows 10 or 11 PC, open **PowerShell**, paste this line and press Enter:
+
+```powershell
+irm https://raw.githubusercontent.com/Fungusware/CdRip-releases/main/install-copymycd.ps1 | iex
+```
+
+This runs [the install script](install-copymycd.ps1), which downloads Copy my CD from this page, checks the file, installs it for the current Windows user and puts a **Copy my CD** icon on the desktop. It then asks, once, for an optional email address for the gnudb backup (see below). It is not code-signed.
+
+Afterwards, in Windows **Settings > Bluetooth & devices > AutoPlay**, choose **Take no action** for CDs and USB sticks, so other windows don't cover it. The screens say "Stuck? Phone John."
+
+Covers come from the [Cover Art Archive](https://coverartarchive.org); like any website, it and the Internet Archive, which stores the pictures, can see your internet address.
+
+The rest of this page is about the original console version, CdRip.
+
 ## What it does
 
 - Looks up the artist, album and song names online
