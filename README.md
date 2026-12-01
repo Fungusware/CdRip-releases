@@ -22,9 +22,16 @@ irm https://raw.githubusercontent.com/Fungusware/CdRip-releases/main/install-cop
 
 This runs [the install script](install-copymycd.ps1), which downloads Copy my CD from this page, checks the file, installs it for the current Windows user and puts a **Copy my CD** icon on the desktop. It then asks, once, for an optional email address for the gnudb backup (see below). It is not code-signed.
 
-Afterwards, in Windows **Settings > Bluetooth & devices > AutoPlay**, choose **Take no action** for CDs and USB sticks, so other windows don't cover it. The screens say "Stuck? Phone John."
+Afterwards, in Windows **Settings > Bluetooth & devices > AutoPlay**, choose **Take no action** for CDs and USB sticks, so other windows don't cover it. The screens say "Stuck? Phone for help."
 
 Covers come from the [Cover Art Archive](https://coverartarchive.org); like any website, it and the Internet Archive, which stores the pictures, can see your internet address.
+
+**Updating:** close Copy my CD and run the same line again. The version number is in the bottom right corner of every screen.
+
+**Version history**
+
+- **0.9.1:** the help message now reads "Stuck? Phone for help." The version number is shown on screen.
+- **0.9.0:** first beta.
 
 The rest of this page is about the original console version, CdRip.
 

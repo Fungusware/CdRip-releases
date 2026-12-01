@@ -6,8 +6,8 @@
     [Net.ServicePointManager]::SecurityProtocol = [Net.ServicePointManager]::SecurityProtocol -bor [Net.SecurityProtocolType]::Tls12
 
     # One fixed version, checked against its fingerprint before anything in it is run.
-    $version = '0.9.0'
-    $sha256 = '5867238249862FA729CDED8F3C766B860D70ED5B12D3481EBBEC6B9491234ADE'
+    $version = '0.9.1'
+    $sha256 = 'C270B7621031A8F6B51DA2C70713461821F67EBC831DC4D433F8F13D9FC3C9E1'
     $url = "https://github.com/Fungusware/CdRip-releases/releases/download/copymycd-v$version/CopyMyCD-$version-win-x64.zip"
 
     if (-not [Environment]::Is64BitOperatingSystem) { throw 'Copy my CD needs 64-bit Windows 10 or 11.' }
@@ -17,7 +17,7 @@
     New-Item -ItemType Directory $temp | Out-Null
     try {
         $zip = Join-Path $temp 'CopyMyCD.zip'
-        Write-Host 'Downloading Copy my CD (about 53 MB)...'
+        Write-Host "Downloading Copy my CD $version (about 53 MB)..."
         Invoke-WebRequest -Uri $url -OutFile $zip -UseBasicParsing
         if ((Get-FileHash $zip -Algorithm SHA256).Hash -ne $sha256) {
             throw 'The download is damaged or has been changed, so nothing was installed.'
