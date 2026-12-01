@@ -6,8 +6,8 @@
     [Net.ServicePointManager]::SecurityProtocol = [Net.ServicePointManager]::SecurityProtocol -bor [Net.SecurityProtocolType]::Tls12
 
     # One fixed version, checked against its fingerprint before anything in it is run.
-    $version = '0.9.1'
-    $sha256 = 'C270B7621031A8F6B51DA2C70713461821F67EBC831DC4D433F8F13D9FC3C9E1'
+    $version = '0.9.2'
+    $sha256 = '304BDF5A0E8CC96970461383853777EDE3264132D08031FDED3E037D68838E2D'
     $url = "https://github.com/Fungusware/CdRip-releases/releases/download/copymycd-v$version/CopyMyCD-$version-win-x64.zip"
 
     if (-not [Environment]::Is64BitOperatingSystem) { throw 'Copy my CD needs 64-bit Windows 10 or 11.' }

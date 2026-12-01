@@ -30,6 +30,7 @@ Covers come from the [Cover Art Archive](https://coverartarchive.org); like any 
 
 **Version history**
 
+- **0.9.2:** the CD tray opens by itself when a CD is needed, on drives that support it. The name of the song being copied is shown.
 - **0.9.1:** the help message now reads "Stuck? Phone for help." The version number is shown on screen.
 - **0.9.0:** first beta.
 
